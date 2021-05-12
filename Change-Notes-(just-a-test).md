@@ -1,0 +1,1 @@
+What do you think about having the change notes on a wiki page like [here](https://github.com/mtrubs/intellibot/wiki/Change-Notes)?
